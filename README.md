@@ -22,6 +22,8 @@ This is a different project from our Analytics entry Senja Scout, Consumer entry
 
 ## Build / install
 
+**Installable APK:** https://github.com/queenking69/senja-saku/releases/download/v1.0/senja-saku.apk (v1.0, debug-signed, minSdk 26, SHA256 `5cd28040f1a6d74a38c7c567c9f5fb5e00b90eb671f947470f3a280a53dc00dd`, signature verified with apksigner).
+
 The CI workflow in `docs/ci/build.yml` (copy to `.github/workflows/build.yml` to enable) runs unit tests + `assembleDebug` and uploads the APK as the `senja-saku-apk` artifact. Locally, with Android Studio / JDK 17 + Android SDK 34:
 
 ```bash
