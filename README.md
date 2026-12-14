@@ -22,7 +22,7 @@ This is a different project from our Analytics entry Senja Scout, Consumer entry
 
 ## Build / install
 
-The APK is built by GitHub Actions on every push (`.github/workflows/build.yml`): unit tests + `assembleDebug`, APK uploaded as the `senja-saku-apk` artifact. Locally, with Android Studio / JDK 17 + Android SDK 34:
+The CI workflow in `docs/ci/build.yml` (copy to `.github/workflows/build.yml` to enable) runs unit tests + `assembleDebug` and uploads the APK as the `senja-saku-apk` artifact. Locally, with Android Studio / JDK 17 + Android SDK 34:
 
 ```bash
 gradle testDebugUnitTest assembleDebug
